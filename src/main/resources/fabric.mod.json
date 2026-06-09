@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "variantbridge",
+  "version": "${version}",
+  "name": "VariantBridge",
+  "description": "Lets 'variant' items (e.g. More Stick Variants) count as their stock counterpart in any recipe — present or future, vanilla or modded. Config-driven and purely additive: it only ever ADDS variant acceptance, never removes an existing recipe match.",
+  "authors": ["nonprofit"],
+  "contact": {},
+  "license": "MIT",
+
+  "environment": "*",
+
+  "entrypoints": {
+    "main": [
+      "dev.nonprofit.variantbridge.VariantBridge"
+    ]
+  },
+
+  "mixins": [
+    "variantbridge.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
